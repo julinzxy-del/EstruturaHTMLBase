@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Desafio</title>
+</head>
+<body>
+    <h1 id="inicio">Exemplo de matéria em um Blog</h1>
+    <hr>
+    <h2>Índice</h2>
+    <ul>
+        <li><a href="#Estruturas">Estruturas básicas em HTML</a></li>
+        <li><a href="#Tags">Tags</a></li>
+        <li><a href="#Atributos">Atributos</a></li>
+        <li><a href="#Textos">Textos</a></li>
+        <li><a href="#listas ordenadas e Não ordenadas">Listas ordenadas e Não ordenadas</a></li>
+        <li><a href="#Links">Links</a></li>
+        <li><a href="#Referencias">Referências</a></li>
+    </ul>
+    <h2 id="Estruturas"><mark>Estruturas básicas em HTML</mark></h2>
+    <a href="#inicio">voltar</a>
+
+    <p>A estrutura básica do HTML é o esqueleto de uma página web. Ela define para o navegador como o conteúdo deve ser organizado e interpretado.
+
+    Estrutura básica de um documento HTML 
+    &lt;!DOCTYPE html&gt;<br>
+    &lt;html lang="pt-BR"&gt;<br>
+    &lt;head&gt;<br>
+    &lt;meta charset="UTF-8"&gt;<br>
+    &lt;title>Título da Página&lt;/title&gt;<br>
+    &lt;/head&gt;<br>
+    &lt;body&gt;<br>
+    &lt;h1>Olá, mundo!&lt;/h1&gt;<br>
+    Este é um exemplo de página HTML. <br>
+    &lt;/body&gt;<br>
+    &lt;/html&gt;<br>
+    <p>Explicando cada parte
+!DOCTYPE html
+
+Informa ao navegador que o documento usa HTML5.
+
+Evita erros de interpretação.
+
+html
+
+Tag principal que envolve todo o conteúdo da página.
+
+O atributo lang="pt-BR" indica o idioma do site.
+
+head
+
+Contém informações da página, que não aparecem diretamente para o usuário.
+
+Usado para:
+
+meta charset="UTF-8" → define acentuação e caracteres especiais
+
+title → título exibido na aba do navegador
+
+Links de CSS, fontes, ícones etc.
+
+body
+
+Parte visível do site.
+
+Aqui ficam textos, imagens, botões, links, formulários, etc.</p>
+
+<h2 id="Tags"><mark>Tags</mark></h2>
+<a href="#inicio">voltar</a>
+<p>As tags no HTML são marcações usadas para dizer ao navegador como o conteúdo deve ser estruturado e exibido em uma página web.
+
+O que são tags?
+
+Tags são escritas entre sinais de menor que &lt; e maior que &gt; e normalmente vêm em pares:
+<br>
+&lt;p&gt;Isso é um parágrafo&lt;/p&gt;
+<br>
+
+&lt;p&gt; → tag de abertura
+<br>
+&lt;/p&gt; → tag de fechamento</p>
+<p>Resumo rápido
+<ul>
+        <li>Tags são os blocos de construção do HTML</li>
+        <li>Elas definem estrutura e significado</li>
+        <li>O navegador lê as tags e exibe o conteúdo corretamente</li>
+</ul></p>
+
+<h2 id="Atributos"><mark>Atributos</mark></h2>
+<a href="#inicio">voltar</a>
+<p>Os atributos em HTML são usados para fornecer informações adicionais sobre um elemento. Eles são incluídos na tag de abertura e geralmente vêm em pares nome-valor.
+Exemplo de atributo
+&lt;a href="https://www.exemplo.com"&gt;Visite nosso site&lt;/a&gt;
+<br>
+No exemplo acima, href é o atributo que especifica o URL para o qual o link aponta.</p>
+<p>Principais atributos em HTML
+<ul>
+        <li>href: usado em &lt;a&gt; para definir o destino do link</li>
+
+        <li>src: usado em &lt;img&gt; para especificar o caminho da imagem</li>
+
+        <li>alt: usado em &lt;img&gt; para fornecer um texto alternativo</li>
+
+        <li>id: atribui um identificador único ao elemento</li>
+</ul></p>
+
+<h2 id="Textos"><mark>Textos</mark></h2>
+<a href="#inicio">voltar</a>
+<p>Os textos em HTML são elementos essenciais para estruturar e apresentar conteúdo em uma página web. Eles são organizados usando várias tags que definem diferentes níveis de importância e formatação.
+Algumas das principais tags de texto incluem:
+<ul>
+        <li>&lt;h1&gt; a &lt;h6&gt;: usadas para títulos e subtítulos, onde &lt;h1&gt; é o mais importante e &lt;h6&gt; o menos importante.</li>
+
+        <li>&lt;p&gt;: usada para parágrafos de texto.</li>
+
+        <li>&lt;strong&gt;: usada para destacar texto em negrito, indicando ênfase forte.</li>
+
+        <li>&lt;em&gt;: usada para enfatizar texto em itálico.</li>
+
+        <li>&lt;br&gt;: insere uma quebra de linha.</li>
+</ul></p>
+    <h2 id="listas ordenadas e Não ordenadas"><mark>Listas ordenadas e Não ordenadas</mark></h2>
+    <a href="#inicio">voltar</a>
+<p>As listas em HTML são usadas para organizar itens de forma estruturada. Existem dois tipos principais de listas: listas ordenadas e listas não ordenadas.
+<ul>
+        <li>Listas não ordenadas (&lt;ul&gt;): usadas quando a ordem dos itens não é importante. Cada item da lista é representado por uma tag &lt;li&gt; (list item).</li>
+
+        <li>Listas ordenadas (&lt;ol&gt;): usadas quando a ordem dos itens é relevante. Assim como nas listas não ordenadas, cada item é representado por uma tag &lt;li&gt;, mas os itens são numerados automaticamente.</li>
+</ul></p>
+<h2 id="Links"><mark>Links</mark></h2>
+<a href="#inicio">voltar</a>
+<p>Os links em HTML são elementos que permitem navegar entre páginas ou seções de uma página. Eles são criados usando a tag &lt;a&gt; (anchor).
+Exemplo de link
+&lt;a href="https://www.exemplo.com"&gt;Visite nosso site&lt;/a&gt;
+<br>
+No exemplo acima, href é o atributo que especifica o destino do link.</p>
+<hr>
+<h2 id="Referencias">Referencias</h2>
+<a href="#inicio">voltar</a>
+
+<ul>
+        <li><a href="https://developer.mozilla.org/pt-BR/docs/Web/HTML" target="_blank">Mozilla Developer Network</a></li>
+        <li><a href="https://www.dio.me" target="_blank">Dio.me</a></li>
+</ul>
+
+</body>
+</html>
